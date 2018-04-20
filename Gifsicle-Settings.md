@@ -1,0 +1,7 @@
+# Gifsicle
+
+| Option              | Loader Default | Library Default | Description                                                                                                                                                                                                                                   |
+| :------------------ | :------------- | :-------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `interlaced`        | `false`        | `false`         | Interlace gif for progressive rendering.                                                                                                                                                                                                      |
+| `optimizationLevel` | `2`            | `1`             | Select an optimization level between `1` and `3`. `1` stores only the changed portion of each image. `2` also uses transparency to shrink the file further. `3` tries several optimization methods (usually slower, sometimes better results) |
+| `colors`            | `256`          | `256`           | Reduce the number of distinct colors in each output GIF to num or less. Num must be between 2 and 256.                                                                                                                                        |
